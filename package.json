@@ -11,10 +11,14 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
     "fstream": "^1.0.12",
     "glob": "^7.2.3",
     "inflight": "^1.0.6",
     "lodash.isequal": "^4.5.0",
+    "multer": "^2.1.1",
+    "mysql2": "^3.22.0",
     "rimraf": "^2.7.1"
   }
 }
