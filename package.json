@@ -2,7 +2,7 @@
   "name": "spotify-importer",
   "version": "1.0.0",
   "description": "Aplicación para importar datos de Spotify",
-  "main": "index.js",
+  "main": "src/functions/*.js",
   "scripts": {
     "start": "node index.js",
     "test": "echo \"Error: no test specified\""
